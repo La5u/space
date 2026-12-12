@@ -1,0 +1,13 @@
+# Local workspace files
+/Include/
+/Lib/
+/Scripts/
+/bin/
+/include/
+/lib/
+/lib64
+/v/
+/pyvenv.cfg
+/build/
+__pycache__/
+*.pyc
